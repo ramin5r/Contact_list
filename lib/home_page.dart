@@ -94,8 +94,6 @@ class _HomePageState extends State<HomePage> {
             ),
 
             const SizedBox(height: 10),
-
-            // LIST (اصلاح اصلی اینجاست)
             Expanded(
               child: contacts.isEmpty
                   ? const Center(
@@ -137,8 +135,6 @@ class _HomePageState extends State<HomePage> {
             Text(contacts[index].contact),
           ],
         ),
-
-        // اصلاح Row
         trailing: SizedBox(
           height: 70,
           child: Row(
